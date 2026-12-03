@@ -1,0 +1,57 @@
+
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+
+\definecolor{heading}{RGB}{30,65,110}
+
+\begin{document}
+
+\begin{center}
+    {\Large\bfseries AWS PRACTICAL 12}\\[0.3cm]
+    {\large\bfseries PEER REVIEW ON
+    ``QUANTUM MACHINE LEARNING''}\\[0.4cm]
+    {\normalsize }
+\end{center}
+
+\vspace{0.5cm}
+
+\section*{\color{heading} \quad REVIEWER }
+
+\begin{enumerate}[leftmargin=*, itemsep=0.6em]
+
+\item Experimental evidence is lacking to support
+the claimed benefits of Quantum Machine Learning.
+
+\item A clear comparison between quantum and
+classical machine learning is missing.
+
+\item Proper performance evaluation methods
+and metrics are not provided.
+
+\item Quantum algorithms are not explained
+in sufficient technical detail.
+
+\item The process of converting classical data
+into quantum states needs more explanation.
+
+\item The effects of quantum noise and errors
+are not discussed properly.
+
+\item The challenges involved in training
+quantum machine learning models are overlooked.
+
+\item The scalability of QML models with larger
+datasets and more qubits is unclear.
+
+\item Hardware requirements and computational
+costs are not discussed in detail.
+
+\item More real-world applications and case
+studies are needed to support the research.
+
+\end{enumerate}
+
+\end{document}
