@@ -1,0 +1,100 @@
+\documentclass[12pt,a4paper]{article}
+
+% Packages
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{enumitem}
+
+\setstretch{1.15}
+
+\begin{document}
+
+% Title
+\begin{center}
+    {\LARGE \textbf{Cyber Security}}\\[0.5cm]
+    {\large Sanskruti Gaidhane}\\
+    {\large PRN: 26070521113}\\
+    {\large Section:B2}\\
+    {\large August 14, 2026}
+\end{center}
+
+\vspace{0.5cm}
+
+\section*{1 Introduction to Cyber Security}
+
+Cyber Security is the practice of protecting computers, networks, 
+applications, and data from unauthorized access, cyber attacks, and 
+other digital threats. In today's digital world, people and organizations 
+depend heavily on technology for communication, education, banking, and 
+business.
+
+Cyber Security helps protect sensitive information such as passwords, 
+personal details, financial information, and confidential business data. 
+It includes technologies, processes, and practices designed to keep 
+digital systems safe.
+
+\section*{2 Impact of Cyber Security}
+
+Cyber Security has become an important part of modern technology and 
+society. As the use of the internet and digital services increases, 
+the risk of cyber attacks also increases. Organizations use security 
+measures to protect their systems and prevent unauthorized access.
+
+Cyber Security is important in areas such as banking, healthcare, 
+education, government, and online communication. Strong security 
+practices can help reduce data breaches, identity theft, malware 
+infections, and other cyber threats.
+
+\section*{3 Advantages of Cyber Security}
+
+Cyber Security provides many benefits to individuals, organizations, 
+and society. Some of the major advantages include:
+
+\begin{itemize}
+    \item Protection of personal and confidential information
+    \item Prevention of unauthorized access
+    \item Protection against malware and cyber attacks
+    \item Improved data privacy and security
+    \item Safe online banking and digital transactions
+    \item Protection of business networks and systems
+    \item Increased trust in digital services
+\end{itemize}
+
+Cyber Security also helps organizations maintain the availability 
+and reliability of their systems while protecting important digital 
+resources.
+
+\section*{4 Disadvantages and Challenges of Cyber Security}
+
+Despite its importance, Cyber Security also has several challenges. 
+Maintaining secure systems requires continuous monitoring, regular 
+updates, and trained professionals.
+
+Other challenges include:
+
+\begin{itemize}
+    \item High cost of security infrastructure
+    \item Constantly evolving cyber threats
+    \item Need for regular software and security updates
+    \item Lack of awareness among users
+    \item Complexity of managing security systems
+    \item Risk of data breaches despite security measures
+\end{itemize}
+
+Therefore, individuals and organizations must follow good security 
+practices such as using strong passwords, keeping software updated, 
+avoiding suspicious links, and protecting sensitive information.
+
+\section*{5 Conclusion}
+
+Cyber Security is essential for protecting digital systems, networks, 
+and information from cyber threats. It plays a significant role in 
+modern communication, banking, education, healthcare, and business.
+
+Although cyber security faces several challenges, responsible use 
+of technology and proper security practices can greatly reduce risks. 
+With continuous awareness, effective security measures, and regular 
+updates, individuals and organizations can create a safer digital 
+environment.
+
+\end{document}
