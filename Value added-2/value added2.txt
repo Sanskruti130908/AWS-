@@ -1,0 +1,233 @@
+
+\documentclass[10pt,a3paper,landscape]{article}
+
+\usepackage[margin=1cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage{tcolorbox}
+\usepackage{multicol}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{lmodern}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\columnsep}{0.5cm}
+\setlist[itemize]{leftmargin=*,nosep}
+\renewcommand{\familydefault}{\sfdefault}
+
+% Colors
+\definecolor{navy}{RGB}{15,40,75}
+\definecolor{teal}{RGB}{0,130,140}
+\definecolor{lightblue}{RGB}{225,240,248}
+\definecolor{lightgray}{RGB}{245,247,250}
+
+% Section box
+\newtcolorbox{mybox}[1]{
+    colback=lightgray,
+    colframe=teal,
+    title=\textbf{#1},
+    coltitle=white,
+    colbacktitle=navy,
+    fonttitle=\large,
+    boxrule=1pt,
+    arc=3mm,
+    left=3mm,
+    right=3mm,
+    top=2mm,
+    bottom=2mm,
+    before skip=3mm,
+    after skip=3mm
+}
+
+\begin{document}
+
+% TITLE
+\begin{tcolorbox}[
+    colback=navy,
+    colframe=navy,
+    arc=3mm,
+    center title
+]
+\centering
+{\color{white}\Huge\bfseries QUANTUM MACHINE LEARNING}\\[3mm]
+{\color{white}\Large Combining Quantum Computing and Machine Learning}\\[3mm]
+{\color{white}\large
+}\\[2mm]
+{\color{white}\normalsize
+}
+\end{tcolorbox}
+
+\vspace{2mm}
+
+\begin{multicols}{3}
+
+% COLUMN 1
+\begin{mybox}{1. INTRODUCTION}
+Quantum Machine Learning (QML) combines
+quantum computing with machine learning.
+
+It explores how quantum computers can help
+solve certain complex computational problems.
+It is an emerging field with the potential to
+improve some machine learning tasks.
+\end{mybox}
+
+\begin{mybox}{2. BACKGROUND AND ANALYSIS}
+Traditional machine learning uses classical
+computers to study data and find patterns.
+
+Modern machine learning includes:
+\begin{itemize}
+    \item Deep Neural Networks
+    \item Natural Language Processing
+    \item Large Language Models
+\end{itemize}
+
+QML explores the use of quantum systems
+for machine learning tasks. Its practical
+advantages are still being researched.
+\end{mybox}
+
+\begin{mybox}{3. LITERATURE REVIEW}
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|p{3.2cm}|p{3.2cm}|}
+\hline
+\rowcolor{lightblue}
+\textbf{Research Paper} & \textbf{Main Focus}\\
+\hline
+Acharya et al. (2025) &
+Quantum error correction\\
+\hline
+Cao et al. (2019) &
+Quantum chemistry\\
+\hline
+Santagati et al. (2024) &
+Drug design using quantum computers\\
+\hline
+\end{tabular}
+\end{mybox}
+
+% COLUMN 2
+\begin{mybox}{4. METHODOLOGY}
+The general QML process can be represented
+using the following steps:
+
+\vspace{3mm}
+\centering
+\begin{tikzpicture}[
+    node distance=8mm,
+    every node/.style={
+        draw=teal,
+        fill=lightblue,
+        rounded corners,
+        minimum width=5cm,
+        minimum height=8mm,
+        align=center,
+        font=\small\bfseries
+    },
+    arrow/.style={-{Stealth},thick,teal}
+]
+\node (a) {Input Data};
+\node (b) [below=of a] {Data Encoding};
+\node (c) [below=of b] {Quantum Circuit};
+\node (d) [below=of c] {Measurement};
+\node (e) [below=of d] {Output Result};
+
+\draw[arrow] (a)--(b);
+\draw[arrow] (b)--(c);
+\draw[arrow] (c)--(d);
+\draw[arrow] (d)--(e);
+\end{tikzpicture}
+
+\vspace{3mm}
+\raggedright
+The input data is converted into a quantum
+format. A quantum circuit processes the
+information, and measurement produces
+the output.
+\end{mybox}
+
+\begin{mybox}{5. RESULT}
+The paper discusses the possible benefits
+and future applications of Quantum Machine
+Learning.
+
+\begin{itemize}
+    \item QML may help with certain complex computations.
+    \item It connects quantum computing with machine learning.
+    \item It has potential applications in science and technology.
+\end{itemize}
+
+\textbf{Note:} The supplied paper does not
+provide experimental data, accuracy values,
+or measured performance graphs. Therefore,
+no numerical result is claimed.
+\end{mybox}
+
+% COLUMN 3
+\begin{mybox}{6. APPLICATIONS}
+Possible application areas include:
+
+\begin{itemize}
+    \item Drug discovery and medicine
+    \item Climate science
+    \item Material research
+    \item Traffic management
+    \item Financial prediction
+    \item Data analysis
+\end{itemize}
+\end{mybox}
+
+\begin{mybox}{7. DISCUSSION}
+Quantum Machine Learning is still developing.
+Researchers are studying whether quantum
+computers can provide advantages for selected
+machine learning problems.
+
+However, practical use requires further
+research and improvement in quantum
+technology.
+\end{mybox}
+
+\begin{mybox}{8. CONCLUSION}
+Quantum Machine Learning combines two
+important technologies: quantum computing
+and machine learning.
+
+It has the potential to support research in
+different fields. Although it is still evolving,
+future developments may make it useful for
+solving selected complex problems.
+\end{mybox}
+
+\begin{mybox}{9. REFERENCES}
+\footnotesize
+[1] Acharya, R. et al. (2025).
+Quantum error correction below the surface
+code threshold. \textit{Nature}, 638, 920--926.
+
+\vspace{2mm}
+[2] Cao, Y. et al. (2019).
+Quantum chemistry in the age of quantum
+computing. \textit{Chemical Reviews},
+119(19), 10856--10915.
+
+\vspace{2mm}
+[3] Santagati, R. et al. (2024).
+Drug design on quantum computers.
+\textit{Nature Physics}, 20, 549--557.
+\end{mybox}
+
+\end{multicols}
+
+\vfill
+\begin{center}
+{\color{navy}\small\bfseries
+QUANTUM MACHINE LEARNING -- A DEVELOPING FIELD OF FUTURE TECHNOLOGY}
+\end{center}
+
+\end{document}
