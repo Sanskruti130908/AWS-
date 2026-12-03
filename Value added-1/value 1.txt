@@ -1,0 +1,142 @@
+
+\documentclass[10pt,a4paper]{article}
+
+% Packages
+\usepackage[margin=0.65in]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+
+% Colors
+\definecolor{navy}{HTML}{17365D}
+\definecolor{blue}{HTML}{2874A6}
+\definecolor{gray}{HTML}{555555}
+
+% Formatting
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+
+\titleformat{\section}
+{\large\bfseries\color{navy}}
+{}{0em}{}[\titlerule]
+
+\titlespacing{\section}{0pt}{10pt}{5pt}
+
+\setlist[itemize]{
+    leftmargin=18pt,
+    itemsep=2pt,
+    topsep=2pt
+}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue
+}
+
+\begin{document}
+
+%---------------- HEADER ----------------
+
+\begin{center}
+    {\Huge \textbf{\color{navy} SANSKRITI GAIDHANE}}\\[6pt]
+
+    {\large B.Tech Student | Computer Science and Engineering}\\[7pt]
+
+    \faPhone\ 9673323361
+    \quad
+    \faEnvelope\
+    \href{mailto:sanskrutighaidhane13@gmail.com}
+    {sanskrutighaidhane13@gmail.com}
+\end{center}
+
+\vspace{3pt}
+
+%---------------- PROFILE ----------------
+
+\section*{PROFILE}
+
+A passionate and hardworking first-year B.Tech Computer
+Science student interested in coding and technology.
+Enthusiastic about learning new skills, exploring new ideas,
+and developing technical knowledge.
+
+%---------------- EDUCATION ----------------
+
+\section*{EDUCATION}
+
+\textbf{Symbiosis Institute of Technology}\\
+B.Tech in Computer Science and Engineering
+
+\vspace{4pt}
+
+\textbf{Sanskar Vidya Sagar}\\
+Higher Secondary Education
+
+%---------------- SKILLS ----------------
+
+\section*{TECHNICAL AND PERSONAL SKILLS}
+
+\begin{itemize}
+    \item HTML
+    \item C Programming
+    \item Communication Skills
+    \item Creative Thinking
+\end{itemize}
+
+%---------------- ACHIEVEMENTS ----------------
+
+\section*{ACHIEVEMENTS AND CERTIFICATIONS}
+
+\begin{itemize}
+    \item \textbf{Kathak Dance:}
+    Certified Kathak Dancer.
+
+    \item \textbf{Elementary Drawing Examination:}
+    Successfully passed with Grade A.
+
+    \item \textbf{Intermediate Drawing Examination:}
+    Successfully passed with Grade A.
+\end{itemize}
+
+%---------------- HOBBIES ----------------
+
+\section*{HOBBIES AND INTERESTS}
+
+\begin{itemize}
+    \item Classical Dancing
+    \item Sketching
+    \item Portrait Making
+\end{itemize}
+
+%---------------- CAREER OBJECTIVE ----------------
+
+\section*{CAREER OBJECTIVE}
+
+To continuously improve my technical and creative abilities,
+gain practical experience, and build a successful career
+in the field of Computer Science and Technology.
+
+%---------------- DATE AND SIGNATURE ----------------
+
+\vspace{12pt}
+
+\begin{flushright}
+    \textbf{Date:} \underline{\hspace{3cm}}\\[22pt]
+
+    \textbf{Signature:}\\[18pt]
+
+    \textbf{Sanskriti Gaidhane}
+\end{flushright}
+
+\vfill
+
+\begin{center}
+    {\small\color{gray}
+    \textit{Thank you for considering my profile.}}
+\end{center}
+
+\end{document}
