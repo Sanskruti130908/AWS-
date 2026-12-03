@@ -1,0 +1,144 @@
+
+documentclass[12pt, letterpaper]{article}
+
+usepackage{amsmath}
+
+title{Practical No. 4 - Using Mathematical Expressions}
+author{Sanskruti Gaidhane}
+date{11th September 2026}
+
+pagenumbering{gobble}
+
+begin{document}
+
+maketitle
+
+section{Inline Mode Example}
+
+begin{math}
+E=mc^2
+end{math}
+is typeset in a paragraph using inline math mode---as is
+$E=mc^2$, and so too is (E=mc^2).
+
+vspace{1cm}
+
+section{Display Mode Example}
+
+Formula for mass-energy equivalence is
+[
+E=mc^2
+]
+
+For (c=1), the formula expresses the identity
+begin{equation}
+E=m
+end{equation}
+
+vspace{1cm}
+
+section{Pythagorean Theorem}
+
+The Pythagorean theorem is given by
+[
+x^2+y^2=z^2
+]
+
+For (n2)
+[
+x^n+y^n=z^n
+]
+
+section{Simple Mathematical Expressions}
+
+A simple mathematical expression
+(sqrt{x^2+1}) is written using inline math mode
+begin{math}
+sqrt{x^2+1}
+end{math}
+
+The same expression can be written without numbering
+using display mode
+[
+sqrt{x^2+1}
+]
+
+It can also be written using the displaymath environment
+begin{displaymath}
+sqrt{x^2+1}
+end{displaymath}
+
+And using the equation environment
+begin{equation}
+sqrt{x^2+1}
+end{equation}
+
+section{Complex Equations}
+
+Subscripts in math mode are written as (a_b), and
+superscripts are written as (a^b). These can be
+combined and nested to write expressions such as
+
+[
+T^{i_1 i_2 dots i_p}_{j_1 j_2 dots j_q}
+=
+T(x^{i_1},dots,x^{i_p},e_{j_1},dots,e_{j_q})
+]
+
+We write integrals using (int) and fractions using
+(frac{a}{b}). Limits are placed on integrals using
+superscripts and subscripts
+
+[
+int_0^1 frac{dx}{e^x}
+=
+frac{e-1}{e}
+]
+
+Lowercase Greek letters are written as
+(omega) and (delta).
+
+Uppercase Greek letters are written as
+(Omega) and (Delta).
+
+vspace{0.5cm}
+
+section{Quadratic Formula}
+
+[
+x=frac{-bpmsqrt{b^2-4ac}}{2a}
+]
+
+section{Complex Mathematical Expression}
+
+[
+7left(pi+int_0^1
+frac{x^4(1-x)^4}{1+x^2},dxright)=22
+]
+
+section{Derivative}
+
+The derivative of a function is defined as
+
+[
+frac{df}{dt}
+=
+lim_{hto 0}
+frac{f(t+h)-f(t)}{h}
+]
+
+section{Conclusion}
+
+In this practical, we learned how to write and format
+mathematical expressions in LaTeX using Overleaf.
+We explored inline and display math modes, numbered
+and unnumbered equations, subscripts, superscripts,
+fractions, integrals, Greek letters, square roots,
+and limits. We also learned how to represent complex
+mathematical formulas clearly and accurately.
+Thus, LaTeX provides an effective way to typeset
+mathematical expressions in technical and academic
+documents.
+
+end{document}
+```
