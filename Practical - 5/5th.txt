@@ -1,0 +1,66 @@
+\documentclass[runningheads]{llncs}
+
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{url}
+
+\begin{document}
+
+\title{Quantum Machine Learning}
+
+\author{Sanskruti Gaidhane\inst{1} \and
+Sanskruti Gaidhane, Trirashmi2.3 [Aadya] \and
+Heena\inst{3} [Tri]}
+
+\authorrunning{F. Author et al.}
+
+\institute{Symbiosis \and
+Springer Heidelberg, Europaplatz 3, D-69115 Heidelberg, Germany\\ \email{lncs@springer.com}\\ \url{http://www.springer.com/gp/computer-science/lncs} \and ABC Institute, Ruprecht-Karls-University Heidelberg, Heidelberg, Germany\\ \email{\{abc,lncs\}@uni-heidelberg.de}}
+\maketitle
+
+\begin{abstract}
+As a result of fast developing Artificial Intelligence, the methods of machine learning (ML) have become indispensable tools in modern science, technologies, and business. On the contrary, as programmable quantum computers have been developed and fault-tolerant large-scale quantum computers may appear in the future, the idea of Quantum Machine Learning (QML), which is supposed to take advantage of quantum mechanics in machine learning, has appeared. Despite the fact that QML is perceived as a promising application of quantum computing, the benefits of QML as compared to the classical algorithms need to be discovered.
+\end{abstract}
+
+\section{Introduction}
+Quantum computing is a novel area of study that offers great computational capability to deal with tough computational problems that cannot be tackled through conventional classical means. In a recent study conducted at Google, researchers demonstrated how the quantum processor can solve a computational problem in less than five minutes that takes septillion years for a classical computer to solve.
+
+\section{Analysis}
+Classical machine learning studies are far from novel; indeed, having gone through decades of development, classical machine learning algorithms have become highly developed; nevertheless, it was only recently that the latest classical machine learning technologies, including deep neural networks, language models, and natural language processing, became a norm in almost all scientific disciplines and industrial practices. It can be claimed that rapid development of machine learning witnessed during recent years could be largely explained by the availability of high computational capacity, which enables the usage of machine learning algorithms on large datasets.
+
+\section{Recommendation for Advancement of QML and QAML}
+Quantum Computing is usually considered as a very promising technology that could potentially possess some advantages compared to existing technologies in terms of executing some computations. The connection between Quantum computing and Machine Learning technologies is under examination with the aim to speed up computation, look for new opportunities in feature extraction, and improve data security against tampering and hacking (military applications could be considered).
+
+\section{Conclusion}
+Quantum Machine Learning is described as an area of science that is yet to evolve, but holds the capacity to transform socioeconomics owing to its problem-solving ability in areas such as the development of custom medicines for diseases like cancer, climate science through the use of novel materials in reducing carbon emissions, traffic management using traffic data, or prediction of future economic crises based on banking and stock data sets.
+
+\section*{References}
+\begin{description}
+\item R. Acharya et al., Quantum error correction below the surface code threshold. Nature 638, 920-926 (2025)\\[1mm]
+    \textit{Article} \hfill \textit{Google Scholar}
+    \item Y. Cao et al., Quantum chemistry in the age of quantum computing. Chem. Rev. 119(19), 10856-10915 (2019)\\[1mm]
+    \textit{Article} \hfill \textit{Google Scholar}
+    \item R. Santagati et al., Drug design on quantum computers. Nat. Phys. 20, 549-557 (2024)\\[1mm]
+    \textit{Article} \hfill \textit{Google Scholar}
+\end{description}
+
+\section*{Author Information}
+\item R. Acharya et al., Quantum error correction below the surface code threshold. Nature 638, 920-926 (2025)\\[1mm]
+    \textit{Article} \hfill \textit{Google Scholar}
+    \item Y. Cao et al., Quantum chemistry in the era of quantum computing. Chem. Rev. 119(19), 10856-10915 (2019)\\[1mm]
+    \textit{Article} \hfill \textit{Google Scholar}
+    \item R. Santagati et al., Drug discovery on quantum computers. Nat. Phys. 20, 549-557 (2024)\\[1mm]
+    \textit{Article} \hfill \textit{Google Scholar}
+\bibitem{ref_proc1}
+Author, F., Author, S.: Title of a proceedings paper. In: Editor, F., Editor, S. (eds.) CONFERENCE 2016, LNCS, vol. 9999, pp. 1--13. Springer, Heidelberg (2016). \url{https://doi.org/10.10007/1234567890}
+\bibitem{ref_book1}
+F. Author, S. Author, T. Author: Title of book. 2nd edn. Publisher, Location (1999)
+
+\bibitem{ref_proc2}
+A.-B. Author: Title of contribution. In: Proceedings of the 9th International Conference on Proceedings. pp. 1--2. Publisher, Location (2010)
+
+\bibitem{ref_url1}
+LNCS Homepage, \url{http://www.springer.com/lncs}, last accessed 2023/10/25
+\end{thebibliography}
+
+\end{document}
