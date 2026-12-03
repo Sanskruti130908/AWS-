@@ -1,0 +1,183 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{array}
+\usepackage{setspace}
+\usepackage{xcolor}
+
+\usetikzlibrary{positioning,arrows.meta}
+
+\setstretch{1.1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+
+% PAGE 1
+
+\begin{center}
+{\large\textbf{PRACTICAL NO. 3C}}
+
+\vspace{0.3cm}
+
+{\LARGE\textbf{The Architecture of Machine Learning}}
+
+\vspace{0.4cm}
+
+\textbf{Sanskruti Gaidhane}\\
+\textbf{PRN: 26070521113}\\
+\textbf{Section: B}\\
+\end{center}
+
+
+\vspace{0.4cm}
+
+\section{Introduction}
+
+Machine Learning (ML) is a branch of Artificial
+Intelligence that allows computers to learn from data
+and make predictions without being explicitly programmed.
+It is used in applications such as facial recognition,
+recommendation systems, healthcare, and fraud detection.
+
+\section{Architecture of Machine Learning}
+
+Machine Learning architecture describes the different
+stages involved in building and using a machine learning
+model. It consists of the following steps:
+
+\begin{enumerate}
+    \item \textbf{Data Collection:} Gathering data
+    from sources such as databases, sensors, and websites.
+
+    \item \textbf{Data Preprocessing:} Cleaning and
+    organising data by removing errors and missing values.
+
+    \item \textbf{Model Selection:} Choosing a suitable
+    algorithm according to the problem.
+
+    \item \textbf{Model Training:} Teaching the model
+    to identify patterns from the collected data.
+\end{enumerate}
+
+\section{Working of Machine Learning Architecture}
+
+The machine learning process continues with model
+evaluation and deployment.
+
+\begin{enumerate}
+    \setcounter{enumi}{4}
+
+    \item \textbf{Model Evaluation:} Testing the model
+    to check its accuracy and performance.
+
+    \item \textbf{Deployment:} Using the trained model
+    in real-world applications to make predictions.
+\end{enumerate}
+
+\subsection{Architecture Diagram}
+
+The following diagram shows the basic working process
+of a machine learning system.
+
+\begin{figure}[H]
+\centering
+
+\begin{tikzpicture}[
+node distance=0.55cm,
+block/.style={
+rectangle,
+rounded corners,
+draw=blue!60!black,
+fill=blue!8,
+minimum width=4cm,
+minimum height=0.55cm,
+align=center,
+font=\small
+},
+arrow/.style={-{Stealth},thick}
+]
+
+\node[block] (a) {Data Collection};
+\node[block, below=of a] (b) {Data Preprocessing};
+\node[block, below=of b] (c) {Model Selection};
+\node[block, below=of c] (d) {Model Training};
+\node[block, below=of d] (e) {Model Evaluation};
+\node[block, below=of e] (f) {Deployment};
+
+\draw[arrow] (a)--(b);
+\draw[arrow] (b)--(c);
+\draw[arrow] (c)--(d);
+\draw[arrow] (d)--(e);
+\draw[arrow] (e)--(f);
+
+\end{tikzpicture}
+
+\caption{Basic Architecture of Machine Learning}
+\end{figure}
+
+\subsection{Types of Machine Learning}
+
+There are three main types of machine learning:
+
+\begin{itemize}
+    \item \textbf{Supervised Learning:} Learns from
+    labelled data.
+
+    \item \textbf{Unsupervised Learning:} Finds patterns
+    in unlabelled data.
+
+    \item \textbf{Reinforcement Learning:} Learns
+    through rewards and penalties.
+\end{itemize}
+
+\section{Components of Machine Learning}
+
+The table below describes the main components of
+machine learning architecture.
+
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.5}
+
+\begin{tabular}{|p{3.5cm}|p{8cm}|}
+\hline
+\textbf{Component} & \textbf{Function} \\
+\hline
+Data Collection & Collects required data. \\
+\hline
+Preprocessing & Cleans and organises data. \\
+\hline
+Model Selection & Selects a suitable algorithm. \\
+\hline
+Training & Helps the model learn patterns. \\
+\hline
+Evaluation & Checks model performance. \\
+\hline
+Deployment & Uses the model for predictions. \\
+\hline
+\end{tabular}
+
+\caption{Components and Their Functions}
+\end{table}
+
+\section{Applications of Machine Learning}
+
+Machine Learning is used in many fields:
+
+\begin{itemize}
+    \item \textbf{Healthcare:} Disease prediction.
+    \item \textbf{Education:} Personalised learning.
+    \item \textbf{Banking:} Fraud detection.
+    \item \textbf{E-commerce:} Product recommendations.
+    \item \textbf{Transportation:} Traffic prediction.
+\end{itemize}
+
+\section*{Conclusion}
+
+Hence we have successfully created a document with figures and tables.
+
+\end{document}
