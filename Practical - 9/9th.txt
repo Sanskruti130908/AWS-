@@ -1,0 +1,257 @@
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.68in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+
+\definecolor{navy}{RGB}{20,48,105}
+\definecolor{purple}{RGB}{103,55,190}
+
+\titleformat{\section}
+{\large\bfseries\color{navy}}{}{0pt}{}
+
+\setlist[enumerate]{
+leftmargin=1.7em,
+itemsep=3pt,
+topsep=3pt
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{
+Practical No. 9 -- Batch B2
+\quad | \quad Page \thepage
+}
+\renewcommand{\headrulewidth}{0pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\begin{document}
+
+\begin{titlepage}
+\begin{center}
+
+\vspace*{1.2cm}
+
+{\Large\bfseries\color{navy}
+PRACTICAL NO. 9}
+
+
+\begin{center}
+{\LARGE\bfseries\color{navy}
+SUMMARY OF MY PRESENTATION}
+\end{center}
+
+\begin{enumerate}
+\begin{document}
+
+\begin{center}
+    
+\end{center}
+
+\begin{center}
+    \textbf{Quantum Machine Learning}
+\end{center}
+
+Presentation explains Quantum Machine Learning (QML),
+its working process, research studies, applications,
+advantages and limitations. It combines quantum computing
+with machine learning to explore new ways of processing data.
+
+\section*{1. Introduction}
+
+\begin{itemize}
+    \item \textbf{Quantum Computing:} Uses quantum bits called
+    qubits and concepts like superposition and entanglement.
+
+    \item \textbf{Machine Learning:} Learns patterns from data
+    and helps in classification and prediction.
+
+    \item \textbf{Objective:} To understand QML fundamentals,
+    architecture, applications and future scope.
+\end{itemize}
+
+\section*{2. Literature Review}
+
+\begin{itemize}
+    \item \textbf{Quantum Chemistry in the Age of Quantum
+    Computing:} Explains how quantum algorithms help study
+    molecules and chemical properties.
+
+    \item \textbf{Supervised Learning with Quantum-Enhanced
+    Feature Spaces:} Explains how quantum feature spaces
+    can be used for supervised learning.
+
+    \item \textbf{Effect of Data Encoding:} Studies how
+    encoding data affects the performance and capabilities
+    of quantum machine learning models.
+\end{itemize}
+
+\section*{3. Methodology}
+
+\begin{itemize}
+    \item \textbf{Data Collection:} Select a dataset for learning.
+
+    \item \textbf{Preprocessing:} Clean and normalize the data.
+
+    \item \textbf{Quantum Encoding:} Convert classical data
+    into quantum states.
+
+    \item \textbf{Quantum Processing:} Apply quantum gates
+    using quantum circuits.
+
+    \item \textbf{Measurement:} Obtain classical outputs
+    from quantum circuits.
+
+    \item \textbf{Evaluation:} Check and compare prediction
+    results.
+\end{itemize}
+
+\section*{4. Results}
+
+\begin{itemize}
+    \item Classical Machine Learning is widely used.
+    \item Hybrid Quantum Machine Learning is still developing.
+    \item Quantum hardware is in an early stage due to
+    practical limitations.
+\end{itemize}
+
+\section*{5. Discussion}
+
+\begin{itemize}
+    \item \textbf{Benefits:} New ways of data representation,
+    scientific modelling and possible applications in
+    chemistry and finance.
+
+    \item \textbf{Challenges:} Hardware noise, limited qubits,
+    circuit depth, scalability and training costs.
+\end{itemize}
+
+\section*{6. Future Scope}
+
+Future research can improve quantum hardware, algorithms,
+error correction and testing methods to make QML more
+useful for real-world problems.
+
+\section*{7. Conclusion}
+
+Quantum Machine Learning combines quantum computing and
+machine learning. It has promising applications in
+scientific modelling, chemistry and finance. However,
+hardware noise, limited qubits and scalability remain
+major challenges. Further research is needed to make
+this technology more reliable.
+\end{center}
+\begin{center}
+
+{\Large\bfseries\color{navy}
+Presentation Photo}\par
+
+\vspace{4pt}
+
+\includegraphics[
+width=0.48\textwidth,
+height=0.21\textheight,
+keepaspectratio
+]{WhatsApp Image.jpeg}
+
+{\small\textit{
+Presenting Quantum Machine Learning -- Practical No. 8
+}}\par
+
+\end{center}
+
+\small
+
+\begin{enumerate}
+
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\newpage
+\begin{center}
+    {\Large \textbf{Questions Asked During the Presentation}}\\[5pt]
+    
+\end{center}
+
+\begin{enumerate}[leftmargin=*]
+
+\item \textbf{How are you going to convert data into quantum?}
+
+\textbf{Answer:}
+
+We convert classical data into quantum data using a
+process called \textbf{Quantum Encoding}. First, we
+collect and preprocess the data. Then, the numerical
+values are mapped into quantum states using quantum
+gates, especially rotation gates. These gates change
+the state of qubits according to the input values.
+After encoding, the quantum circuit processes the
+data using quantum gates and entanglement. Finally,
+measurement gives us classical outputs that can be
+used for prediction and evaluation.
+
+\item \textbf{Why did you use this method?}
+
+\textbf{Answer:}
+
+I used the Quantum Machine Learning method because
+it combines the advantages of quantum computing and
+machine learning. It provides a different approach
+to processing data and solving computational
+problems. Quantum encoding allows classical data
+to be represented in quantum states, while quantum
+circuits process the encoded information. I also
+used a hybrid quantum-classical approach because
+classical computers can help with optimization and
+evaluation. This method is useful for exploring
+potential applications in scientific modelling,
+chemistry and other fields.
+
+\item \textbf{What does QML stand for?}
+
+\textbf{Answer:}
+
+QML stands for \textbf{Quantum Machine Learning}.
+It is a combination of Quantum Computing and
+Machine Learning. Quantum Computing uses qubits
+instead of normal bits and works with concepts
+such as superposition and entanglement. Machine
+Learning helps computers learn patterns from data
+and make predictions. Together, QML explores new
+ways of processing information and solving
+complex computational problems.
+
+\item \textbf{What is the existing system?}
+
+\textbf{Answer:}
+
+The existing system mainly uses \textbf{Classical
+Machine Learning}. It works with traditional
+computers and processes data using normal bits
+(0 and 1). It is widely used for classification,
+prediction and data analysis. However, for certain
+complex problems, traditional approaches may face
+computational and scalability challenges. Our
+presentation explores Quantum Machine Learning
+as an emerging alternative approach. It uses
+qubits and quantum circuits to process information.
+Hybrid systems combine quantum processing with
+classical optimization. However, QML is still
+developing and does not replace classical machine
+learning in general.
+\item \textbf{How will u explain Machine Learning?}
+
+\textbf{Answer:}
+
+Machine Learning (ML) is a part of Artificial Intelligence that allows computers to learn from data, identify patterns and make predictions without being programmed for every task. It helps computers improve their performance by learning from examples and previous information. For example, a computer can learn to identify cats and dogs by studying their pictures.
+
+\end{enumerate}
+
+\end{document}
