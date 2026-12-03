@@ -1,0 +1,253 @@
+
+\documentclass[12pt,a4paper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{cite}
+\usepackage{titlesec}
+\usepackage{hyperref}
+
+% Page settings
+\geometry{
+    left=0.85in,
+    right=0.85in,
+    top=0.75in,
+    bottom=0.75in
+}
+
+\setstretch{1.08}
+\setlength{\parindent}{15pt}
+\setlength{\parskip}{5pt}
+\pagestyle{plain}
+
+\titleformat{\section}
+{\large\bfseries}{\thesection.}{0.5em}{}
+
+\begin{document}
+
+%---------------- PAGE 1 ----------------
+
+\begin{center}
+    {\Large\textbf{Practical No. 10}}\\[8pt]
+    {\LARGE\textbf{Quantum Machine Learning}}\\[8pt]
+    \textbf{Submitted by: Sanskruti Gaidhane
+   \\ Batch : B2}
+\end{center}
+
+\vspace{5pt}
+
+
+
+\section{Introduction}
+
+Quantum computing is an emerging technology
+that uses the principles of quantum mechanics
+to perform computations. Classical computers
+process information using bits, which have
+values of either 0 or 1. In comparison, quantum
+computers use quantum bits, known as qubits,
+which can represent combinations of 0 and 1
+through a property called superposition.
+
+Machine Learning (ML) is a branch of Artificial
+Intelligence that allows computers to learn from
+data, identify patterns, and make predictions.
+When quantum computing is combined with
+machine learning, it forms Quantum Machine
+Learning (QML).
+
+The main aim of QML is to explore how quantum
+properties can improve machine learning tasks.
+Researchers are studying its potential to solve
+complex computational problems and process
+large datasets. Quantum computing has attracted
+attention because of its possible applications
+in science, technology, and industry. However,
+its practical advantages over classical methods
+are still being researched [1].
+
+\section{Background of Quantum Machine Learning}
+
+Classical machine learning is widely used in
+image recognition, data analysis, prediction,
+and decision-making. It mainly depends on
+classical computing methods.
+
+QML introduces quantum techniques into these
+learning processes. It explores how quantum
+algorithms can represent and process information
+in different ways. It is not a complete replacement
+for classical machine learning. Instead, it is
+a developing approach that may provide benefits
+for selected computational tasks.
+
+%---------------- PAGE 2 ----------------
+
+
+
+\section{Working and Principles of QML}
+
+Quantum Machine Learning combines classical
+data processing with quantum circuits. The
+working process generally includes the following
+steps:
+
+\begin{enumerate}
+    \item \textbf{Data Preparation:}
+    Classical data is collected and prepared
+    for processing.
+
+    \item \textbf{Data Encoding:}
+    The prepared information is converted into
+    quantum states using qubits.
+
+    \item \textbf{Quantum Processing:}
+    Quantum circuits perform operations on
+    the encoded information.
+
+    \item \textbf{Measurement:}
+    The quantum system is measured to obtain
+    classical output.
+
+    \item \textbf{Result Analysis:}
+    The output is analysed using classical
+    computing methods to obtain useful results.
+\end{enumerate}
+
+Three important principles form the foundation
+of quantum computing:
+
+\begin{itemize}
+    \item \textbf{Superposition:} A qubit can exist
+    in a combination of different quantum states.
+
+    \item \textbf{Entanglement:} Two or more qubits
+    can have connected quantum states.
+
+    \item \textbf{Quantum Interference:} Quantum
+    states can combine to increase or decrease
+    the probability of particular outcomes.
+\end{itemize}
+
+\section{Applications of Quantum Machine Learning}
+
+Quantum Machine Learning is being explored
+in several important fields.
+
+\textbf{1. Healthcare:}
+QML may help researchers analyse complex medical
+data and support research related to diseases.
+
+\textbf{2. Drug Discovery:}
+Quantum computing can help researchers study
+molecular structures and chemical interactions.
+Quantum chemistry is an important research area
+for these developments [2].
+
+\textbf{3. Finance:}
+It may support financial modelling, risk analysis,
+and the study of complex financial datasets.
+
+\textbf{4. Cybersecurity:}
+QML may be explored for identifying unusual
+data patterns and supporting research into
+security-sensitive systems.
+
+\textbf{5. Scientific Research:}
+It may help investigate complex computational
+problems in physics, chemistry, and other
+scientific fields.
+
+\section{Analysis of Quantum Machine Learning}
+
+Quantum Machine Learning is a rapidly developing
+area of research. Classical machine learning has
+already achieved successful results in many
+industries. However, researchers are investigating
+whether quantum computing can provide additional
+advantages for selected tasks.
+
+One important research area is quantum chemistry,
+where quantum computers may help study complex
+molecular systems. Another area is drug discovery,
+where quantum approaches are being investigated
+to understand chemical structures and interactions
+[2,3].
+
+%---------------- PAGE 3 ----------------
+
+
+
+\section{Challenges and Future Scope}
+
+Although Quantum Machine Learning has great
+potential, it faces several challenges.
+
+\textbf{Hardware Limitations:}
+Current quantum computers have a limited number
+of reliable qubits, which affects their ability
+to perform large computations.
+
+\textbf{Noise and Errors:}
+Quantum systems are sensitive to environmental
+disturbances. These disturbances can affect the
+accuracy of computational results. Researchers
+are studying quantum error correction to improve
+reliability [1].
+
+\textbf{Scalability:}
+Building quantum systems capable of solving
+larger and more complex problems remains difficult.
+
+\textbf{Future Development:}
+Future research should focus on improving quantum
+hardware, reducing errors, and developing efficient
+algorithms. Hybrid quantum-classical systems may
+also help combine the strengths of both computing
+approaches.
+
+\section{Conclusion}
+
+Quantum Machine Learning is an emerging
+technology that combines quantum computing
+with machine learning. It uses principles such
+as superposition, entanglement, and quantum
+interference to explore new ways of processing
+information.
+
+It has potential applications in healthcare,
+finance, drug discovery, cybersecurity, and
+scientific research. However, challenges such
+as hardware limitations, noise, and scalability
+must be addressed before its wider practical use.
+
+Continuous research and technological improvements
+are necessary to make QML more reliable and
+efficient. Overall, Quantum Machine Learning
+is a promising field that may contribute to
+future developments in computing and artificial
+intelligence.
+
+\section{References}
+
+\begin{enumerate}
+
+\item Acharya, R., et al. (2025).
+Quantum error correction below the surface code
+threshold. \textit{Nature}, 638, 920--926.
+
+\item Cao, Y., et al. (2019).
+Quantum chemistry in the age of quantum computing.
+\textit{Chemical Reviews}, 119(19), 10856--10915.
+
+\item Santagati, R., et al. (2024).
+Drug design on quantum computers.
+\textit{Nature Physics}, 20, 549--557.
+
+\end{enumerate}
+
+\end{document}
