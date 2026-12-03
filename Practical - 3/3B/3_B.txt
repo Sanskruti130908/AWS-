@@ -1,0 +1,150 @@
+\documentclass[12pt,a4paper]{article}
+
+% Packages
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{setspace}
+\usepackage{caption}
+
+\setstretch{1.2}
+
+\begin{document}
+\begin{center}
+    \Large\textbf{Practical No. 3B}\\[0.3cm]
+    \LARGE\textbf{Seven Wonders of the World}\\[0.4cm]
+
+    \normalsize
+    Sanskruti Gaidhane\\
+    PRN: 26070521113\\
+    Section: B
+\end{center}
+
+\vspace{0.5cm}
+
+\section*{Introduction}
+
+The Seven Wonders of the World are a collection of
+seven remarkable monuments and structures recognized
+for their historical, architectural and cultural
+importance. These wonders represent the creativity,
+intelligence and achievements of ancient and modern
+civilizations.
+
+The New Seven Wonders of the World were selected
+through a global voting campaign and announced in
+2007. They are located in different parts of the world
+and attract millions of visitors every year.
+
+\section{Taj Mahal, India}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth,height=5cm,keepaspectratio]{taj-mahal.jpg}
+\caption{Taj Mahal, India}
+\end{figure}
+
+The Taj Mahal is a magnificent white marble
+mausoleum located in Agra, India. It was built
+by Mughal Emperor Shah Jahan in memory of his
+wife Mumtaz Mahal. Known for its beautiful
+architecture, intricate designs and gardens,
+it is considered a symbol of love and is a
+proud part of India's cultural heritage.
+
+\section{Great Wall of China}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth,height=5cm,keepaspectratio]{great-wall.jpg}
+\caption{Great Wall of China}
+\end{figure}
+
+The Great Wall of China is one of the most impressive
+architectural structures in the world. It was built
+over several centuries to protect Chinese territories
+from invasions. Stretching across mountains and
+deserts, it represents the strength, determination
+and engineering skills of ancient China.
+
+\section{Petra, Jordan}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth,height=5cm,keepaspectratio]{petra.jpg}
+\caption{Petra, Jordan}
+\end{figure}
+
+Petra is an ancient archaeological city located in
+Jordan. It is famous for its beautiful buildings
+carved directly into pink sandstone cliffs. Built
+by the Nabataeans, Petra was an important trading
+center in ancient times and is popularly known as
+the Rose City.
+
+\section{Christ the Redeemer, Brazil}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth,height=5cm,keepaspectratio]{christ-redeemer.jpg}
+\caption{Christ the Redeemer, Brazil}
+\end{figure}
+
+Christ the Redeemer is a famous statue located on
+Mount Corcovado in Rio de Janeiro, Brazil. It depicts
+Jesus Christ with outstretched arms and symbolizes
+peace and Christianity. The statue is one of the
+most recognizable landmarks in the world and offers
+a beautiful view of the city.
+
+\section{Machu Picchu, Peru}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth,height=5cm,keepaspectratio]{machu-picchu.jpg}
+\caption{Machu Picchu, Peru}
+\end{figure}
+
+Machu Picchu is an ancient Incan city situated high
+in the Andes Mountains of Peru. It is known for its
+beautiful stone structures, terraces and advanced
+construction techniques. Built in the 15th century,
+it reflects the remarkable architectural and
+engineering abilities of the Inca civilization.
+
+\section{Chichen Itza, Mexico}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth,height=5cm,keepaspectratio]{chichen-itza.jpg}
+\caption{Chichen Itza, Mexico}
+\end{figure}
+
+Chichen Itza is an ancient Mayan city located in
+Mexico's Yucatan Peninsula. It is famous for the
+pyramid of El Castillo, also known as the Temple
+of Kukulcan. The site demonstrates the Mayan
+civilization's advanced knowledge of mathematics,
+astronomy and architecture.
+
+\section{Colosseum, Italy}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth,height=5cm,keepaspectratio]{colosseum.jpg}
+\caption{Colosseum, Italy}
+\end{figure}
+
+The Colosseum is a massive ancient amphitheatre
+located in Rome, Italy. It was built during the
+Roman Empire and was used for public events,
+gladiatorial contests and entertainment. Its
+impressive design and construction make it one
+of the greatest examples of Roman architecture.
+
+
+\section*{Conclusion}
+Thus we have created a document containing images using latex.
+
+\end{document}
+```
